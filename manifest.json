@@ -1,0 +1,16 @@
+{
+ "content_version": 1,
+ "app_version": "0.1.1",
+ "download_page": "",
+ "files": [
+  {
+   "name": "eks.json",
+   "sha256": "cdf69a3c0e05aea6e4204720412894098858b5d445070cac2c4141c893221612"
+  },
+  {
+   "name": "anlage_eks_2026-10.pdf",
+   "sha256": "c1cac86eb8632d52eb87169402b080bc0f6fcbb1ad5606fc138ad9419df35fcd",
+   "url": "https://www.arbeitsagentur.de/datei/anlageeks_ba033540.pdf"
+  }
+ ]
+}
